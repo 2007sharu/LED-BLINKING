@@ -1,6 +1,7 @@
 # Automatic Sensor-Based LED Control System Using STM32
 
 ## Aim
+statement
 
 To interface a digital sensor with an STM32 microcontroller and automatically control an LED according to the sensor output.
 
